@@ -1,0 +1,131 @@
+/* Estilo general */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef7fb;
+    margin: 0;
+    color: #333;
+}
+
+/* Encabezado */
+header{
+    background: #1e88e5;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1{
+    margin: 0;
+    font-size: 40px;
+}
+
+header p{
+    font-size: 18px;
+}
+
+/* Menú */
+nav{
+    background: #1565c0;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+/* Contenido */
+main{
+    width: 80%;
+    margin: auto;
+}
+
+/* Secciones */
+section{
+    background: white;
+    margin: 30px 0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px lightgray;
+}
+
+section h2{
+    color: #1565c0;
+    border-bottom: 2px solid #1e88e5;
+    padding-bottom: 8px;
+}
+
+/* Párrafos */
+p{
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* Imágenes */
+img{
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px gray;
+}
+
+/* Listas */
+ul{
+    margin-left: 30px;
+}
+
+li{
+    margin: 8px 0;
+}
+
+/* Tabla */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td{
+    border: 1px solid gray;
+}
+
+th{
+    background: #1e88e5;
+    color: white;
+    padding: 10px;
+}
+
+td{
+    text-align: center;
+    padding: 10px;
+}
+
+tr:nth-child(even){
+    background: #f2f2f2;
+}
+
+/* Pie de página */
+footer{
+    background: #1565c0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Línea horizontal */
+hr{
+    border: none;
+    height: 2px;
+    background: #1e88e5;
+    width: 90%;
+}
+
